@@ -70,7 +70,6 @@ source venv/bin/activate   # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-*(You can manually install `dask`, `xgboost`, `scikit-learn`, `pandas`, `matplotlib`, etc.)*
 
 ### 3. Run Jupyter Notebooks
 ```bash
@@ -93,15 +92,9 @@ Key outcomes from the project include:
 - **Parallel efficiency and speedup** analysis using Dask.
 - Visualizations of **accident severity by hour** and **weather conditions**.
 
-Example visualizations:
-
-![Correlation Heatmap](1.%20data_loading/Correlation_Heatmap.png)  
-![Efficiency Analysis](1.%20data_loading/Efficiency_Analysis.png)  
-![Speedup Analysis](1.%20data_loading/Speedup_Analysis.png)
 
 
 
 ---
 
-## License
-This project is for academic purposes only. Please do not use it for commercial applications without permission.
+
